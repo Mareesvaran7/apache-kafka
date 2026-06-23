@@ -54,7 +54,7 @@ import java.util.Set;
 @FunctionalInterface
 public interface StreamPartitioner<K, V> {
 
-    @Deprecated(since = "4.3", forRemoval = true)
+    @Deprecated(since = "4.4", forRemoval = true)
     Optional<Set<Integer>> partitions(String topic, K key, V value, int numPartitions);
 
     /**
